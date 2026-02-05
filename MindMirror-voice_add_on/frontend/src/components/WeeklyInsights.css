@@ -1,0 +1,107 @@
+.weekly-insights {
+    margin: var(--spacing-lg) 0;
+}
+
+.section-title {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--spacing-md);
+}
+
+.insights-card {
+    background: var(--color-bg-card);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-xl);
+}
+
+.insights-empty {
+    text-align: center;
+    padding: var(--spacing-2xl);
+}
+
+.insight-group {
+    margin-bottom: var(--spacing-lg);
+}
+
+.insight-label {
+    display: block;
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.emotion-tags,
+.theme-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.emotion-tag {
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    text-transform: capitalize;
+    background: var(--color-bg-tertiary);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+}
+
+.emotion-tag.emotion-calm {
+    border-color: var(--color-calm);
+    color: var(--color-calm);
+}
+
+.emotion-tag.emotion-joy {
+    border-color: var(--color-joy);
+    color: var(--color-joy);
+}
+
+.emotion-tag.emotion-sadness {
+    border-color: var(--color-sadness);
+    color: var(--color-sadness);
+}
+
+.emotion-tag.emotion-anxiety {
+    border-color: var(--color-anxiety);
+    color: var(--color-anxiety);
+}
+
+.emotion-tag.emotion-hope {
+    border-color: var(--color-hope);
+    color: var(--color-hope);
+}
+
+.emotion-tag.emotion-frustration {
+    border-color: var(--color-frustration);
+    color: var(--color-frustration);
+}
+
+.emotion-tag.emotion-gratitude {
+    border-color: var(--color-gratitude);
+    color: var(--color-gratitude);
+}
+
+.theme-tag {
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    background: rgba(105, 104, 166, 0.15);
+    color: var(--color-primary-light);
+    border: 1px solid rgba(105, 104, 166, 0.3);
+}
+
+.insight-text {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+    margin: 0;
+}
